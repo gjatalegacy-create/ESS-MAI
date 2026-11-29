@@ -15,11 +15,11 @@
 
 ## ESS-MAI among 450 proposals submitted to EIC Pathfinder Challenges 2026 (DeepRAP)
 
-ESS-MAI, an independent open-source AI research project developed in Albania, was submitted to the European Innovation Council’s 2026 Pathfinder Challenges under DeepRAP, the challenge on deep reasoning, abstraction and planning for trustworthy cognitive AI. The EU Funding & Tenders Portal confirmed receipt on 27 October 2026. The [EIC’s official announcement](https://eic.ec.europa.eu/news/2026-eic-pathfinder-challenges-call-attracts-record-interest-breakthrough-innovators-2026-11-10_en) reports 450 proposals submitted to DeepRAP. The evaluation outcome for ESS-MAI is pending; the submission is not a selection or funding award.
+The EU Funding & Tenders Portal confirmed receipt of the ESS-MAI proposal for **EIC Pathfinder Challenges 2026 — DeepRAP**. The EIC reports **450 submissions** to DeepRAP. The evaluation outcome is pending; no selection or funding award has been announced for ESS-MAI.
 
-The proposal starts from a question we are investigating in public Rust code: **Can an AI system verify that it has both the authority and the evidence to act, and stop when either is missing?** ESS-MAI publishes runnable experiments and counterexamples so that researchers and engineers can test where these guarantees hold and where they break.
+If a public ESS-MAI proof of concept touches a problem you face, tell us where it falls short in your setting. Engineers, academics, companies, startups, architecture builders, AI users and enthusiasts are welcome. We’re offering to work with you, **free of charge**, on a standalone prototype that goes beyond the original POC without requiring ESS-MAI or AIGovern-Cyber. ESS-MAI remains open-source research. **AIGovern-Cyber** is a separate system now being developed toward a commercial product.
 
-[Source code and experiments](https://github.com/gjatalegacy-create/ESS-MAI) · [Research artifacts on Hugging Face](https://huggingface.co/datasets/gjata-legacy/ess-mai-executable-prior-art) · [Archived software on Zenodo](https://doi.org/10.5281/zenodo.22074027)
+[GitHub · ESS-MAI](https://github.com/gjatalegacy-create/ESS-MAI) · [Hugging Face](https://huggingface.co/datasets/gjata-legacy/ess-mai-executable-prior-art) · [EIC · DeepRAP 2026](https://eic.ec.europa.eu/news/2026-eic-pathfinder-challenges-call-attracts-record-interest-breakthrough-innovators-2026-11-10_en) · [LinkedIn](https://www.linkedin.com/in/bledar-gjata-1a527030b/) · [Instagram](https://www.instagram.com/gjata_legacy/) · [Facebook · GJATA](https://www.facebook.com/gjatalegacy)
 
 ## Start here
 
