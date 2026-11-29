@@ -13,6 +13,14 @@
 
 > **Evidence rule:** every public claim is bounded by disclosed source, an executable procedure, or an explicitly identified reference. A successful build proves compilation for the tested scope; it does not prove every architectural or scientific claim.
 
+## ESS-MAI among 450 proposals submitted to EIC Pathfinder Challenges 2026 (DeepRAP)
+
+ESS-MAI, an independent open-source AI research project developed in Albania, was submitted to the European Innovation Council’s 2026 Pathfinder Challenges under DeepRAP, the challenge on deep reasoning, abstraction and planning for trustworthy cognitive AI. The EU Funding & Tenders Portal confirmed receipt on 27 October 2026. The [EIC’s official announcement](https://eic.ec.europa.eu/news/2026-eic-pathfinder-challenges-call-attracts-record-interest-breakthrough-innovators-2026-11-10_en) reports 450 proposals submitted to DeepRAP. The evaluation outcome for ESS-MAI is pending; the submission is not a selection or funding award.
+
+The proposal starts from a question we are investigating in public Rust code: **Can an AI system verify that it has both the authority and the evidence to act, and stop when either is missing?** ESS-MAI publishes runnable experiments and counterexamples so that researchers and engineers can test where these guarantees hold and where they break.
+
+[Source code and experiments](https://github.com/gjatalegacy-create/ESS-MAI) · [Research artifacts on Hugging Face](https://huggingface.co/datasets/gjata-legacy/ess-mai-executable-prior-art) · [Archived software on Zenodo](https://doi.org/10.5281/zenodo.22074027)
+
 ## Start here
 
 | Resource | What it provides |
