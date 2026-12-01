@@ -200,8 +200,11 @@ For exact extraction checks, environment notes, and expected outputs, use each c
 
 - [AI POST Korea — Interview with Bledar Gjata on ESS-MAI](https://www.aipostkorea.com/news/articleView.html?idxno=13242) (10 November 2026, in Korean).
 - [European AI Forum (EAIF) newsletter — ESS-MAI mention in the Albania update](https://eaiforum.substack.com/p/eaif-newsletter-a2c). The newsletter links to the original Business Magazine Albania coverage.
+- Cyber.ba — *From Besa to Code: Can an AI System Keep Its Word?* by Bledar Gjata: [English edition](https://cyber.ba/from-besa-to-code-can-an-ai-system-keep-its-word/) and [Bosnian edition](https://cyber.ba/od-bese-do-koda-moze-li-ai-sistem-odrzati-svoju-rijec/).
+- [Bledar Gjata on Futurium](https://futurium.ec.europa.eu/en/user/61037) — individual participation in the Apply AI Alliance community.
+- [ESS-MAI: An Open Research Project for Governed AI Systems](https://futurium.ec.europa.eu/en/apply-ai-alliance/community-content/ess-mai-open-research-project-governed-ai-systems) — Bledar Gjata’s public introduction of ESS-MAI as a community contribution on Futurium.
 
-These links document public coverage and mentions; they are not technical validation or endorsement.
+These links document media coverage and community participation; they do not constitute technical validation or institutional endorsement.
 
 ## Technical documentation / Dokumentacioni teknik
 
