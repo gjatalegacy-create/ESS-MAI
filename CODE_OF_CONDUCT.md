@@ -16,7 +16,7 @@ Harassment, threats, discriminatory language, deliberate misrepresentation, cred
 
 ## Enforcement
 
-Maintainers may edit, hide, or remove material that violates these standards and may restrict participation when necessary. Security-sensitive or private conduct reports may be sent to [gjata@legacy.al](mailto:gjata@legacy.al).
+Maintainers may edit, hide, or remove material that violates these standards and may restrict participation when necessary. Security-sensitive or private conduct reports may be sent to [gjatalegacy@gmail.com](mailto:gjatalegacy@gmail.com).
 
 This code governs participation in this repository; it is not a statement that every research disagreement has one required interpretation.
 
