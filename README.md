@@ -21,7 +21,7 @@ The EU Funding & Tenders Portal confirmed receipt of the ESS-MAI proposal for **
 
 Researchers and architecture builders are welcome to propose integrations that preserve the original design and boundaries of both architectures. We invite academics, AI and Rust engineers, students, enthusiasts and people outside the field to ask for evidence or challenge the theory with a reasoned argument or a counterexample. **We credit everyone who contributes documented evidence.**
 
-[Email](mailto:gjata@legacy.al) · [GitHub](https://github.com/gjatalegacy-create/ESS-MAI) · [Hugging Face](https://huggingface.co/datasets/gjata-legacy/ess-mai-executable-prior-art) · [EIC · DeepRAP 2026](https://eic.ec.europa.eu/news/2026-eic-pathfinder-challenges-call-attracts-record-interest-breakthrough-innovators-2026-11-10_en) · [LinkedIn · Bledar Gjata](https://www.linkedin.com/in/bledar-gjata-1a527030b/) · [LinkedIn · GJATA](https://www.linkedin.com/company/gjata/posts) · [Facebook · GJATA](https://www.facebook.com/gjatalegacy) · [Instagram](https://www.instagram.com/gjata_legacy/) · [Futurium · EU profile](https://futurium.ec.europa.eu/en/user/61037) · [ORCID](https://orcid.org/0009-0003-7854-266X) · [Zenodo](https://doi.org/10.5281/zenodo.22750188) · [OpenAIRE](https://explore.openaire.eu/search/result?pid=10.5281%2Fzenodo.22750188) · [Software Heritage](https://archive.softwareheritage.org/swh:1:dir:79459e40e31b2a248c87402a1e20b99f067d66d3)
+[Email](mailto:gjatalegacy@gmail.com) · [GitHub](https://github.com/gjatalegacy-create/ESS-MAI) · [Hugging Face](https://huggingface.co/datasets/gjata-legacy/ess-mai-executable-prior-art) · [EIC · DeepRAP 2026](https://eic.ec.europa.eu/news/2026-eic-pathfinder-challenges-call-attracts-record-interest-breakthrough-innovators-2026-11-10_en) · [LinkedIn · Bledar Gjata](https://www.linkedin.com/in/bledar-gjata-1a527030b/) · [LinkedIn · GJATA](https://www.linkedin.com/company/gjata/posts) · [Facebook · GJATA](https://www.facebook.com/gjatalegacy) · [Instagram](https://www.instagram.com/gjata_legacy/) · [Futurium · EU profile](https://futurium.ec.europa.eu/en/user/61037) · [ORCID](https://orcid.org/0009-0003-7854-266X) · [Zenodo](https://doi.org/10.5281/zenodo.22750188) · [OpenAIRE](https://explore.openaire.eu/search/result?pid=10.5281%2Fzenodo.22750188) · [Software Heritage](https://archive.softwareheritage.org/swh:1:dir:79459e40e31b2a248c87402a1e20b99f067d66d3)
 
 [Read the full DeepRAP article and view the three-image set](https://ess-mai.gjatalegacy.chatgpt.site/#deeprap-2026).
 
@@ -174,7 +174,7 @@ For exact extraction checks, environment notes, and expected outputs, use each c
 - **Author / architect:** [Bledar Gjata](https://github.com/gjatalegacy-create)
 - **Project:** ESS-MAI
 - **Organization / affiliation:** Gjata Legacy
-- **Public contact:** [gjata@legacy.al](mailto:gjata@legacy.al)
+- **Public contact:** [gjatalegacy@gmail.com](mailto:gjatalegacy@gmail.com)
 - **Core research concept:** Gjata Collapse Law (GCL)
 - **Implementation:** Rust and Cargo
 - **Status:** active experimental research prototype with partial materialization
