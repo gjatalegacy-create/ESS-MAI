@@ -4,7 +4,7 @@ ESS-MAI is experimental research software and is not represented as a production
 
 ## Private reporting
 
-Do not open a public issue for a finding that includes an exploitable vulnerability, credential, private key, personal data, or other sensitive material. Send a concise report to [gjata@legacy.al](mailto:gjata@legacy.al) with:
+Do not open a public issue for a finding that includes an exploitable vulnerability, credential, private key, personal data, or other sensitive material. Send a concise report to [gjatalegacy@gmail.com](mailto:gjatalegacy@gmail.com) with:
 
 - the affected public path and version or commit;
 - the environment and exact reproduction steps;
