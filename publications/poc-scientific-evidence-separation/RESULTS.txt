@@ -1,0 +1,10 @@
+{"case":"text-only","textEvaluations":1,"failedMeasurements":0,"distinctObservations":0,"supporting":0,"contradicting":0,"conflictingRecords":0,"status":"HOLD_MISSING_OBSERVATION"}
+{"case":"repeated text","textEvaluations":3,"failedMeasurements":0,"distinctObservations":0,"supporting":0,"contradicting":0,"conflictingRecords":0,"status":"HOLD_MISSING_OBSERVATION"}
+{"case":"failed measurement","textEvaluations":0,"failedMeasurements":1,"distinctObservations":0,"supporting":0,"contradicting":0,"conflictingRecords":0,"status":"HOLD_MISSING_OBSERVATION"}
+{"case":"unrelated observation","textEvaluations":0,"failedMeasurements":0,"distinctObservations":0,"supporting":0,"contradicting":0,"conflictingRecords":0,"status":"HOLD_MISSING_OBSERVATION"}
+{"case":"declared support","textEvaluations":0,"failedMeasurements":1,"distinctObservations":1,"supporting":1,"contradicting":0,"conflictingRecords":0,"status":"SUPPORT_IN_FIXTURE"}
+{"case":"declared counterevidence","textEvaluations":0,"failedMeasurements":1,"distinctObservations":1,"supporting":0,"contradicting":1,"conflictingRecords":0,"status":"COUNTEREVIDENCE_IN_FIXTURE"}
+{"case":"duplicate observation","textEvaluations":0,"failedMeasurements":0,"distinctObservations":1,"supporting":1,"contradicting":0,"conflictingRecords":0,"status":"SUPPORT_IN_FIXTURE"}
+{"case":"opposing observations","textEvaluations":0,"failedMeasurements":0,"distinctObservations":2,"supporting":1,"contradicting":1,"conflictingRecords":0,"status":"HOLD_CONFLICT"}
+{"case":"conflicting same identity","textEvaluations":0,"failedMeasurements":0,"distinctObservations":0,"supporting":0,"contradicting":0,"conflictingRecords":1,"status":"HOLD_CONFLICT"}
+9/9 synthetic cases passed
