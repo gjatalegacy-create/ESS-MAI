@@ -1,8 +1,10 @@
-# ESS-MAI — Scientific Evidence Separation (bounded PoC)
+# ESS-MAI POC014 — Scientific Evidence Separation (bounded PoC)
 
 **Bledar Gjata · Gjata Legacy | 23 December 2026**
 
 **Theory of ESS-MAI, already materialized in a bounded form in AIGovern-Cyber Local.** This public companion experiment isolates the epistemic distinction, not the commercial implementation. The parent architecture and its derivative keep a failure of a measurement distinct from evidence against a proposition and from a question awaiting evidence.
+
+[POC014-1 — From Counterexample to Methodological Advancement](../poc-014-1-scientific-evidence-separation/) is the separately published challenger; the original experiment and results remain unchanged.
 
 ## Scientific question
 

@@ -1,0 +1,32 @@
+POC014: 9/9; pinned result SHA-256 reproduced
+{"name":"C01: missing ID accepted","before":{"textEvaluations":0,"failedMeasurements":0,"distinctObservations":1,"supporting":1,"contradicting":0,"conflictingRecords":0,"status":"SUPPORT_IN_FIXTURE"},"after":{"textEvaluations":0,"failedMeasurements":0,"distinctObservations":0,"supporting":0,"contradicting":0,"conflictingRecords":0,"invalidRecords":1,"excludedRecords":0,"status":"HOLD_INVALID_INPUT"}}
+{"name":"C02: empty ID accepted","before":{"textEvaluations":0,"failedMeasurements":0,"distinctObservations":1,"supporting":1,"contradicting":0,"conflictingRecords":0,"status":"SUPPORT_IN_FIXTURE"},"after":{"textEvaluations":0,"failedMeasurements":0,"distinctObservations":0,"supporting":0,"contradicting":0,"conflictingRecords":0,"invalidRecords":1,"excludedRecords":0,"status":"HOLD_INVALID_INPUT"}}
+{"name":"C03: invalid outcome counted","before":{"textEvaluations":0,"failedMeasurements":0,"distinctObservations":1,"supporting":0,"contradicting":0,"conflictingRecords":0,"status":"HOLD_MISSING_OBSERVATION"},"after":{"textEvaluations":0,"failedMeasurements":0,"distinctObservations":0,"supporting":0,"contradicting":0,"conflictingRecords":0,"invalidRecords":1,"excludedRecords":0,"status":"HOLD_INVALID_INPUT"}}
+{"name":"C04: unsupported kind silently ignored","before":{"textEvaluations":0,"failedMeasurements":0,"distinctObservations":1,"supporting":1,"contradicting":0,"conflictingRecords":0,"status":"SUPPORT_IN_FIXTURE"},"after":{"textEvaluations":0,"failedMeasurements":0,"distinctObservations":1,"supporting":1,"contradicting":0,"conflictingRecords":0,"invalidRecords":1,"excludedRecords":0,"status":"HOLD_INVALID_INPUT"}}
+{"name":"C05: scope conflation (revision not represented)","before":{"textEvaluations":0,"failedMeasurements":0,"distinctObservations":2,"supporting":1,"contradicting":1,"conflictingRecords":0,"status":"HOLD_CONFLICT"},"after":{"textEvaluations":0,"failedMeasurements":0,"distinctObservations":1,"supporting":1,"contradicting":0,"conflictingRecords":0,"invalidRecords":0,"excludedRecords":1,"status":"SUPPORT_IN_FIXTURE"}}
+{"name":"C06: invalid outcome coexists with support","before":{"textEvaluations":0,"failedMeasurements":0,"distinctObservations":2,"supporting":1,"contradicting":0,"conflictingRecords":0,"status":"SUPPORT_IN_FIXTURE"},"after":{"textEvaluations":0,"failedMeasurements":0,"distinctObservations":1,"supporting":1,"contradicting":0,"conflictingRecords":0,"invalidRecords":1,"excludedRecords":0,"status":"HOLD_INVALID_INPUT"}}
+OPEN: a copied observation with a new declared identity remains two observations in the fixture; independence not demonstrated.
+19/19 successor checks passed (17 full-field comparisons, 2 invalid-input checks).
+POC014 mutation text count: survived
+POC014 mutation support count: survived
+POC014 mutation counter count: survived
+POC014 mutation conflict count: survived
+POC014 mutation scope: detected
+POC014 mutation failure classification: detected
+POC014 mutation duplicate count: detected
+POC014 mutation score: 3/7 detected; 4 survived.
+POC014-1 mutation text count: detected
+POC014-1 mutation support count: detected
+POC014-1 mutation counter count: detected
+POC014-1 mutation conflict count: detected
+POC014-1 mutation scope: detected
+POC014-1 mutation failure classification: detected
+POC014-1 mutation duplicate count: detected
+POC014-1 mutation invalid ID absent: detected
+POC014-1 mutation invalid outcome: detected
+POC014-1 mutation invalid priority: detected
+POC014-1 mutation score: 10/10 selected mutations detected; no universal coverage claim.
+32/32 additional JSON boundary probes passed.
+Independent Python oracle: 11111/11111 full-field matches.
+Order reversal: 11111/11111 matching outcomes.
+Finite synthetic domain only; not a proof over arbitrary data or native AIG-C.
