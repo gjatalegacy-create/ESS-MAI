@@ -1,0 +1,21 @@
+# POC014-3 · Public ESS-MAI source map
+
+All links point to [ESS-MAI at `7b9a298`](https://github.com/gjatalegacy-create/ESS-MAI/tree/7b9a298c9c1a332279d96b321b06d731db392f3f). The sources below describe three distinct bodies of evidence.
+
+## POC014-1 · What was observed?
+
+The [batch classifier](https://github.com/gjatalegacy-create/ESS-MAI/blob/7b9a298c9c1a332279d96b321b06d731db392f3f/publications/poc-014-1-scientific-evidence-separation/method.js#L7-L38) counts failed measurements separately from observations. Its [historical state challenge](https://github.com/gjatalegacy-create/ESS-MAI/blob/7b9a298c9c1a332279d96b321b06d731db392f3f/publications/poc-014-1-scientific-evidence-separation/HISTORICAL_STATE_CHALLENGE.md#L9-L38) shows why identity matters. Histories containing A and B respectively yield equal counts. Adding A to each leaves one distinct observation in the first history and two in the second.
+
+## POC006 · When can a failure constrain a later candidate?
+
+The [scientific failure contract](https://github.com/gjatalegacy-create/ESS-MAI/blob/7b9a298c9c1a332279d96b321b06d731db392f3f/publications/executable-prior-art/poc-006-living-negative-knowledge-verified-reentry/shadow-contracts/src/negative_asset.rs#L50-L75) carries the hypothesis, assumptions, test and findings. This context alone cannot establish a verdict. The [verdict map](https://github.com/gjatalegacy-create/ESS-MAI/blob/7b9a298c9c1a332279d96b321b06d731db392f3f/publications/executable-prior-art/poc-006-living-negative-knowledge-verified-reentry/POSITIVE_NEGATIVE_PARALLELISM.md#L23-L53) requires proof for a rigorous negative. The [research register](https://github.com/gjatalegacy-create/ESS-MAI/blob/7b9a298c9c1a332279d96b321b06d731db392f3f/docs/NEGATIVE_RESULTS.md#L9-L17) distinguishes a supported route (K+), a verified failure within its scope (K−) and an unresolved gap (HOLD).
+
+The [detached experiment](https://github.com/gjatalegacy-create/ESS-MAI/blob/7b9a298c9c1a332279d96b321b06d731db392f3f/publications/executable-prior-art/poc-006-living-negative-knowledge-verified-reentry/experiment/src/main.rs#L34-L75) stops before scoring if required history fails verification. With verified history, the [repeat candidate scores zero](https://github.com/gjatalegacy-create/ESS-MAI/blob/7b9a298c9c1a332279d96b321b06d731db392f3f/publications/executable-prior-art/poc-006-living-negative-knowledge-verified-reentry/experiment/src/main.rs#L149-L171). The filter uses [maximum Jaccard similarity over word stems](https://github.com/gjatalegacy-create/ESS-MAI/blob/7b9a298c9c1a332279d96b321b06d731db392f3f/publications/executable-prior-art/poc-006-living-negative-knowledge-verified-reentry/source_core/src/pro_nk_gate.rs#L290-L314) and [graduated penalties](https://github.com/gjatalegacy-create/ESS-MAI/blob/7b9a298c9c1a332279d96b321b06d731db392f3f/publications/executable-prior-art/poc-006-living-negative-knowledge-verified-reentry/source_core/src/pro_nk_gate.rs#L367-L395). The [published limits](https://github.com/gjatalegacy-create/ESS-MAI/blob/7b9a298c9c1a332279d96b321b06d731db392f3f/publications/executable-prior-art/poc-006-living-negative-knowledge-verified-reentry/RESULTS.md#L84-L101) leave the full negative commit receipt and a cross-process restart untested as a complete chain.
+
+## Public Rust workspace · What should be investigated next?
+
+The [continuation logic](https://github.com/gjatalegacy-create/ESS-MAI/blob/7b9a298c9c1a332279d96b321b06d731db392f3f/quantum/src/progressive_debatic/runtime.rs#L186-L223) asks what concrete evidence could replace a rejected basis. The [negative handoff](https://github.com/gjatalegacy-create/ESS-MAI/blob/7b9a298c9c1a332279d96b321b06d731db392f3f/quantum/src/main.rs#L1575-L1619) requires reported persistence. The [workspace import path](https://github.com/gjatalegacy-create/ESS-MAI/blob/7b9a298c9c1a332279d96b321b06d731db392f3f/quantum/src/main.rs#L516-L538) can proceed with an empty vault after a read error. The stricter guard above belongs to the detached POC006 experiment.
+
+## Scope of the adaptation
+
+POC014-3 introduces exact scope and revision matching, batch versus resumed agreement, and replay against an external SHA-256 receipt. These are synthetic controls. Agreement checks classification consistency. It supplies no independent scientific observation or evidence of production recovery.

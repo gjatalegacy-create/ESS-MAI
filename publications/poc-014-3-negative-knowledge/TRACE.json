@@ -1,0 +1,513 @@
+{
+  "continuation": {
+    "pin": {
+      "schema": "ESS-MAI/014-3/journal/v1",
+      "count": 3,
+      "sha256": "74152eed1ffaad62a74f34a382a6b1de4556abe697fbf985dc5827c62150153e"
+    },
+    "journal": {
+      "schema": "ESS-MAI/014-3/journal/v1",
+      "entries": [
+        {
+          "sequence": 1,
+          "parent": null,
+          "key": "d10d6e91733b585fb46493892ec7796550a165e3152b0ee5d2bb086cafed077a",
+          "incoming": null,
+          "task": {
+            "candidate": {
+              "name": "sum-summaries",
+              "revision": "1"
+            },
+            "context": {
+              "claim": "Sample A contains blue beads",
+              "conditions": "tray 1 / white light",
+              "domain": "synthetic beads",
+              "project": "ESS-MAI",
+              "revision": "1"
+            },
+            "prefix": [
+              {
+                "id": "B",
+                "kind": "observation",
+                "origin": "B",
+                "outcome": "support",
+                "scope": "[\"ESS-MAI\",\"synthetic beads\",\"Sample A contains blue beads\",\"1\",\"tray 1 / white light\"]"
+              }
+            ],
+            "suffix": [
+              {
+                "id": "A",
+                "kind": "observation",
+                "origin": "A",
+                "outcome": "support",
+                "scope": "[\"ESS-MAI\",\"synthetic beads\",\"Sample A contains blue beads\",\"1\",\"tray 1 / white light\"]"
+              }
+            ]
+          },
+          "finding": {
+            "contract": "ESS-MAI/014-3/full-report/by-declared-origin/v1",
+            "scope": "[\"ESS-MAI\",\"synthetic beads\",\"Sample A contains blue beads\",\"1\",\"tray 1 / white light\"]",
+            "hypothesis": "Adding the two aggregate reports gives the exact continuation.",
+            "boundary": {
+              "schema": "ESS-MAI/014-2/v1",
+              "scope": "[\"ESS-MAI\",\"synthetic beads\",\"Sample A contains blue beads\",\"1\",\"tray 1 / white light\"]",
+              "counts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "rows": [
+                [
+                  "B",
+                  1
+                ]
+              ]
+            },
+            "reference": {
+              "textEvaluations": 0,
+              "failedMeasurements": 0,
+              "distinctObservations": 2,
+              "supporting": 2,
+              "contradicting": 0,
+              "conflictingRecords": 0,
+              "invalidRecords": 0,
+              "excludedRecords": 0,
+              "status": "SUPPORT_IN_FIXTURE"
+            },
+            "kind": "K+",
+            "reason": "FIXTURE_MATCH",
+            "question": "Which distinct boundary case should challenge this route next?",
+            "proof": {
+              "prediction": {
+                "textEvaluations": 0,
+                "failedMeasurements": 0,
+                "distinctObservations": 2,
+                "supporting": 2,
+                "contradicting": 0,
+                "conflictingRecords": 0,
+                "invalidRecords": 0,
+                "excludedRecords": 0,
+                "status": "SUPPORT_IN_FIXTURE"
+              },
+              "reference": {
+                "textEvaluations": 0,
+                "failedMeasurements": 0,
+                "distinctObservations": 2,
+                "supporting": 2,
+                "contradicting": 0,
+                "conflictingRecords": 0,
+                "invalidRecords": 0,
+                "excludedRecords": 0,
+                "status": "SUPPORT_IN_FIXTURE"
+              },
+              "bits": [
+                1,
+                1
+              ],
+              "differences": []
+            }
+          },
+          "id": "b8850d6c74c1c6b1dd7593df23d240695b963bdb760c45161cf34bdb48e7557e"
+        },
+        {
+          "sequence": 2,
+          "parent": "b8850d6c74c1c6b1dd7593df23d240695b963bdb760c45161cf34bdb48e7557e",
+          "key": "88e24fedf321702c737fd700c9408271f5e42198cbdf866ff6eae74e89358325",
+          "incoming": null,
+          "task": {
+            "candidate": {
+              "name": "sum-summaries",
+              "revision": "1"
+            },
+            "context": {
+              "claim": "Sample A contains blue beads",
+              "conditions": "tray 1 / white light",
+              "domain": "synthetic beads",
+              "project": "ESS-MAI",
+              "revision": "1"
+            },
+            "prefix": [
+              {
+                "id": "A",
+                "kind": "observation",
+                "origin": "A",
+                "outcome": "support",
+                "scope": "[\"ESS-MAI\",\"synthetic beads\",\"Sample A contains blue beads\",\"1\",\"tray 1 / white light\"]"
+              }
+            ],
+            "suffix": [
+              {
+                "id": "A",
+                "kind": "observation",
+                "origin": "A",
+                "outcome": "support",
+                "scope": "[\"ESS-MAI\",\"synthetic beads\",\"Sample A contains blue beads\",\"1\",\"tray 1 / white light\"]"
+              }
+            ]
+          },
+          "finding": {
+            "contract": "ESS-MAI/014-3/full-report/by-declared-origin/v1",
+            "scope": "[\"ESS-MAI\",\"synthetic beads\",\"Sample A contains blue beads\",\"1\",\"tray 1 / white light\"]",
+            "hypothesis": "Adding the two aggregate reports gives the exact continuation.",
+            "boundary": {
+              "schema": "ESS-MAI/014-2/v1",
+              "scope": "[\"ESS-MAI\",\"synthetic beads\",\"Sample A contains blue beads\",\"1\",\"tray 1 / white light\"]",
+              "counts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "rows": [
+                [
+                  "A",
+                  1
+                ]
+              ]
+            },
+            "reference": {
+              "textEvaluations": 0,
+              "failedMeasurements": 0,
+              "distinctObservations": 1,
+              "supporting": 1,
+              "contradicting": 0,
+              "conflictingRecords": 0,
+              "invalidRecords": 0,
+              "excludedRecords": 0,
+              "status": "SUPPORT_IN_FIXTURE"
+            },
+            "kind": "K-",
+            "reason": "COUNTEREXAMPLE",
+            "question": "Which identities and signs cross the split? Recompute with the retained origin state.",
+            "proof": {
+              "prediction": {
+                "textEvaluations": 0,
+                "failedMeasurements": 0,
+                "distinctObservations": 2,
+                "supporting": 2,
+                "contradicting": 0,
+                "conflictingRecords": 0,
+                "invalidRecords": 0,
+                "excludedRecords": 0,
+                "status": "SUPPORT_IN_FIXTURE"
+              },
+              "reference": {
+                "textEvaluations": 0,
+                "failedMeasurements": 0,
+                "distinctObservations": 1,
+                "supporting": 1,
+                "contradicting": 0,
+                "conflictingRecords": 0,
+                "invalidRecords": 0,
+                "excludedRecords": 0,
+                "status": "SUPPORT_IN_FIXTURE"
+              },
+              "bits": [
+                0,
+                0
+              ],
+              "differences": [
+                "distinctObservations",
+                "supporting"
+              ]
+            }
+          },
+          "id": "8aeb0d4cef49b47dfa71ef23eff1f646e2599b150ddd0118bad62d2fb66d8c39"
+        },
+        {
+          "sequence": 3,
+          "parent": "8aeb0d4cef49b47dfa71ef23eff1f646e2599b150ddd0118bad62d2fb66d8c39",
+          "key": "0768ff0486ed265d64a7c1a18e5da44a25908baf2da5dca95237a8ebce89b588",
+          "incoming": {
+            "from": "8aeb0d4cef49b47dfa71ef23eff1f646e2599b150ddd0118bad62d2fb66d8c39",
+            "question": "Which identities and signs cross the split? Recompute with the retained origin state."
+          },
+          "task": {
+            "candidate": {
+              "name": "by-origin",
+              "revision": "2"
+            },
+            "context": {
+              "claim": "Sample A contains blue beads",
+              "conditions": "tray 1 / white light",
+              "domain": "synthetic beads",
+              "project": "ESS-MAI",
+              "revision": "1"
+            },
+            "prefix": [
+              {
+                "id": "A",
+                "kind": "observation",
+                "origin": "A",
+                "outcome": "support",
+                "scope": "[\"ESS-MAI\",\"synthetic beads\",\"Sample A contains blue beads\",\"1\",\"tray 1 / white light\"]"
+              }
+            ],
+            "suffix": [
+              {
+                "id": "A",
+                "kind": "observation",
+                "origin": "A",
+                "outcome": "support",
+                "scope": "[\"ESS-MAI\",\"synthetic beads\",\"Sample A contains blue beads\",\"1\",\"tray 1 / white light\"]"
+              }
+            ]
+          },
+          "finding": {
+            "contract": "ESS-MAI/014-3/full-report/by-declared-origin/v1",
+            "scope": "[\"ESS-MAI\",\"synthetic beads\",\"Sample A contains blue beads\",\"1\",\"tray 1 / white light\"]",
+            "hypothesis": "Retaining both signs per declared origin reproduces the full report.",
+            "boundary": {
+              "schema": "ESS-MAI/014-2/v1",
+              "scope": "[\"ESS-MAI\",\"synthetic beads\",\"Sample A contains blue beads\",\"1\",\"tray 1 / white light\"]",
+              "counts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "rows": [
+                [
+                  "A",
+                  1
+                ]
+              ]
+            },
+            "reference": {
+              "textEvaluations": 0,
+              "failedMeasurements": 0,
+              "distinctObservations": 1,
+              "supporting": 1,
+              "contradicting": 0,
+              "conflictingRecords": 0,
+              "invalidRecords": 0,
+              "excludedRecords": 0,
+              "status": "SUPPORT_IN_FIXTURE"
+            },
+            "kind": "K+",
+            "reason": "FIXTURE_MATCH",
+            "question": "Which distinct boundary case should challenge this route next?",
+            "proof": {
+              "prediction": {
+                "textEvaluations": 0,
+                "failedMeasurements": 0,
+                "distinctObservations": 1,
+                "supporting": 1,
+                "contradicting": 0,
+                "conflictingRecords": 0,
+                "invalidRecords": 0,
+                "excludedRecords": 0,
+                "status": "SUPPORT_IN_FIXTURE"
+              },
+              "reference": {
+                "textEvaluations": 0,
+                "failedMeasurements": 0,
+                "distinctObservations": 1,
+                "supporting": 1,
+                "contradicting": 0,
+                "conflictingRecords": 0,
+                "invalidRecords": 0,
+                "excludedRecords": 0,
+                "status": "SUPPORT_IN_FIXTURE"
+              },
+              "bits": [
+                1,
+                1
+              ],
+              "differences": []
+            }
+          },
+          "id": "0a4b651678bbb8023a18d8b6a7dc5c2fff05867c925f18d0d6a260c9c5ac9705"
+        }
+      ]
+    },
+    "replay": {
+      "decision": "BLOCK",
+      "score": 0,
+      "evidence": "8aeb0d4cef49b47dfa71ef23eff1f646e2599b150ddd0118bad62d2fb66d8c39"
+    }
+  },
+  "measurement": {
+    "pin": {
+      "schema": "ESS-MAI/014-3/journal/v1",
+      "count": 2,
+      "sha256": "9186fb4b84954b35fb320764249637c293eeb344c2aa0f0b6b97b48cc9cc17cb"
+    },
+    "journal": {
+      "schema": "ESS-MAI/014-3/journal/v1",
+      "entries": [
+        {
+          "sequence": 1,
+          "parent": null,
+          "key": "f4f8b5ecb54589c912b109c2aec66586333882468df19ddfbb2e766fbb184960",
+          "incoming": null,
+          "task": {
+            "candidate": {
+              "name": "by-origin",
+              "revision": "1"
+            },
+            "context": {
+              "claim": "Sample A contains blue beads",
+              "conditions": "tray 1 / white light",
+              "domain": "synthetic beads",
+              "project": "ESS-MAI",
+              "revision": "1"
+            },
+            "prefix": [
+              {
+                "attempt": "instrument-1",
+                "kind": "failed-measurement",
+                "reason": "sensor unavailable",
+                "scope": "[\"ESS-MAI\",\"synthetic beads\",\"Sample A contains blue beads\",\"1\",\"tray 1 / white light\"]"
+              }
+            ],
+            "suffix": [
+              {
+                "kind": "text",
+                "label": "blue beads mentioned",
+                "scope": "[\"ESS-MAI\",\"synthetic beads\",\"Sample A contains blue beads\",\"1\",\"tray 1 / white light\"]"
+              }
+            ]
+          },
+          "finding": {
+            "contract": "ESS-MAI/014-3/full-report/by-declared-origin/v1",
+            "scope": "[\"ESS-MAI\",\"synthetic beads\",\"Sample A contains blue beads\",\"1\",\"tray 1 / white light\"]",
+            "hypothesis": "Retaining both signs per declared origin reproduces the full report.",
+            "boundary": {
+              "schema": "ESS-MAI/014-2/v1",
+              "scope": "[\"ESS-MAI\",\"synthetic beads\",\"Sample A contains blue beads\",\"1\",\"tray 1 / white light\"]",
+              "counts": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "rows": []
+            },
+            "reference": {
+              "textEvaluations": 1,
+              "failedMeasurements": 1,
+              "distinctObservations": 0,
+              "supporting": 0,
+              "contradicting": 0,
+              "conflictingRecords": 0,
+              "invalidRecords": 0,
+              "excludedRecords": 0,
+              "status": "HOLD_MISSING_OBSERVATION"
+            },
+            "kind": "HOLD",
+            "reason": "NO_OBSERVATION",
+            "question": "Which in-scope observation with a declared origin would answer the question?",
+            "proof": null
+          },
+          "id": "b75855a1df0f07126d8d71192b52eef534cdc939d68f643e534a5f2956ea5e94"
+        },
+        {
+          "sequence": 2,
+          "parent": "b75855a1df0f07126d8d71192b52eef534cdc939d68f643e534a5f2956ea5e94",
+          "key": "0a8cfa8867ec065cd8ad86e47a493dfc9065806eaab753ce96770f1a98eb60d6",
+          "incoming": {
+            "from": "b75855a1df0f07126d8d71192b52eef534cdc939d68f643e534a5f2956ea5e94",
+            "question": "Which in-scope observation with a declared origin would answer the question?"
+          },
+          "task": {
+            "candidate": {
+              "name": "by-origin",
+              "revision": "1"
+            },
+            "context": {
+              "claim": "Sample A contains blue beads",
+              "conditions": "tray 1 / white light",
+              "domain": "synthetic beads",
+              "project": "ESS-MAI",
+              "revision": "1"
+            },
+            "prefix": [
+              {
+                "attempt": "instrument-1",
+                "kind": "failed-measurement",
+                "reason": "sensor unavailable",
+                "scope": "[\"ESS-MAI\",\"synthetic beads\",\"Sample A contains blue beads\",\"1\",\"tray 1 / white light\"]"
+              },
+              {
+                "kind": "text",
+                "label": "blue beads mentioned",
+                "scope": "[\"ESS-MAI\",\"synthetic beads\",\"Sample A contains blue beads\",\"1\",\"tray 1 / white light\"]"
+              }
+            ],
+            "suffix": [
+              {
+                "id": "A",
+                "kind": "observation",
+                "origin": "A",
+                "outcome": "contradict",
+                "scope": "[\"ESS-MAI\",\"synthetic beads\",\"Sample A contains blue beads\",\"1\",\"tray 1 / white light\"]"
+              }
+            ]
+          },
+          "finding": {
+            "contract": "ESS-MAI/014-3/full-report/by-declared-origin/v1",
+            "scope": "[\"ESS-MAI\",\"synthetic beads\",\"Sample A contains blue beads\",\"1\",\"tray 1 / white light\"]",
+            "hypothesis": "Retaining both signs per declared origin reproduces the full report.",
+            "boundary": {
+              "schema": "ESS-MAI/014-2/v1",
+              "scope": "[\"ESS-MAI\",\"synthetic beads\",\"Sample A contains blue beads\",\"1\",\"tray 1 / white light\"]",
+              "counts": [
+                1,
+                1,
+                0,
+                0
+              ],
+              "rows": []
+            },
+            "reference": {
+              "textEvaluations": 1,
+              "failedMeasurements": 1,
+              "distinctObservations": 1,
+              "supporting": 0,
+              "contradicting": 1,
+              "conflictingRecords": 0,
+              "invalidRecords": 0,
+              "excludedRecords": 0,
+              "status": "COUNTEREVIDENCE_IN_FIXTURE"
+            },
+            "kind": "K+",
+            "reason": "FIXTURE_MATCH",
+            "question": "Which distinct boundary case should challenge this route next?",
+            "proof": {
+              "prediction": {
+                "textEvaluations": 1,
+                "failedMeasurements": 1,
+                "distinctObservations": 1,
+                "supporting": 0,
+                "contradicting": 1,
+                "conflictingRecords": 0,
+                "invalidRecords": 0,
+                "excludedRecords": 0,
+                "status": "COUNTEREVIDENCE_IN_FIXTURE"
+              },
+              "reference": {
+                "textEvaluations": 1,
+                "failedMeasurements": 1,
+                "distinctObservations": 1,
+                "supporting": 0,
+                "contradicting": 1,
+                "conflictingRecords": 0,
+                "invalidRecords": 0,
+                "excludedRecords": 0,
+                "status": "COUNTEREVIDENCE_IN_FIXTURE"
+              },
+              "bits": [
+                1,
+                1
+              ],
+              "differences": []
+            }
+          },
+          "id": "82e1c9592415bcb0401ab33066f1e03cd72d8415051cbe2fae6e222d3cd67c97"
+        }
+      ]
+    }
+  }
+}

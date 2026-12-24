@@ -1,0 +1,14 @@
+Aggregate route on B+,A+ matched (K+). On A+,A+ it predicted 2 instead of 1 (K-).
+Verified repeat blocked at 0. By-origin follow-up matched (K+). Earlier K- still active.
+Changed project, domain, claim, revision, conditions, split, metadata or candidate revision triggered review.
+14 HOLD controls. Process-only evidence stays unresolved. False promotion rules refuted.
+Declared aliases collapsed. A changed origin still passes as distinct. Physical independence remains open.
+New contradicting evidence retained the earlier failed attempt. Method K+ and claim counterevidence coexist.
+13 incomplete, inconsistent or unauthorized adjudications held. Unbound follow-ups refused.
+11 inconsistent histories rejected under original receipt and after recomputing entry and journal digests.
+7 fresh-process checks. Missing, unreadable, stale, downgraded or unpinned history held without score.
+Restoration blocked the exact failed task at 0. Revised route admitted for review.
+Python eligibility oracle: 4369 histories, 16 fixtures, lengths 0..3.
+All 85925 decisions matched across 17185 splits and 5 methods.
+K+ 12358, K- 2939, HOLD 70628.
+Finite synthetic decisions only. No origin authentication or journal test.

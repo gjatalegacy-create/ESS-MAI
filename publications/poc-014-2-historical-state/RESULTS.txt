@@ -1,0 +1,10 @@
+H1=[A+], H2=[B+]. All nine initial fields agree.
+Append A+ -> distinct 1 vs 2. Append A- instead -> (s,c,k) (0,0,1) vs (1,1,0).
+65280 assignment pairs in two strata. Empty suffix separated 62820, one observation separated the remaining 2460.
+4096 one-step transitions matched the full POC014-1 report.
+8 lossy projections refuted by explicit witnesses.
+23 malformed or mismatched checkpoints rejected. Counter overflow left state unchanged.
+6 file hand-offs to fresh Node processes matched full replay.
+Python oracle: 11111 ordered histories, 10 fixtures, lengths 0..4.
+All 54321 splits matched every field before and after JSON restore and after continuation on both paths.
+Finite synthetic domain only. No durable restart or provenance test.

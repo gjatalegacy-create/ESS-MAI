@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/gjatalegacy-create/ESS-MAI",
+  "commit": "7b9a298c9c1a332279d96b321b06d731db392f3f",
+  "git_blobs": {
+    "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+    "publications/poc-scientific-evidence-separation/experiment.js": "090305c1fd2c0024ed5cc4054f7c2e39ce4f6f04",
+    "publications/poc-scientific-evidence-separation/README.md": "3770be4bd53ad3584a6a97f3dd810e10fe5db0d1",
+    "publications/poc-scientific-evidence-separation/RESULTS.txt": "ec77b7e1568bf23ecb20877a7681438fe5a29a5c",
+    "publications/poc-014-1-scientific-evidence-separation/README.md": "6b5996d09f69df7df613df94546f4103fc387eb6",
+    "publications/poc-014-1-scientific-evidence-separation/challenge.js": "8ff267333a4cab93f5d6a9392b26a06f43a5fc03",
+    "publications/poc-014-1-scientific-evidence-separation/method.js": "141a66c21a9cc6cf0418509511b07190e42d924d",
+    "publications/poc-014-1-scientific-evidence-separation/independent_check.py": "055976ae0b2759bae7c5bea2511223301e493019",
+    "publications/poc-014-1-scientific-evidence-separation/RESULTS.txt": "fbb696d8e03ebaa46e9526c5b864659f47324435",
+    "publications/poc-014-1-scientific-evidence-separation/HISTORICAL_STATE_CHALLENGE.md": "57c7150b17bf29f7e8e958f161edab7481ec3410",
+    "publications/poc-014-1-scientific-evidence-separation/SHA256SUMS": "ae8a9c9b2549a3ff5819162e50816ad0a2adb391"
+  }
+}
